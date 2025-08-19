@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Conversor de Medidas</string>
+    <string name="hint_valor">Digite o valor</string>
+
+    <string name="btn_metros_km">Metros ➡ Km</string>
+    <string name="btn_km_metros">Km ➡ Metros</string>
+    <string name="btn_km_milhas">Km ➡ Milhas</string>
+    <string name="btn_milhas_km">Milhas ➡ Km</string>
+    <string name="btn_metros_milhas">Metros ➡ Milhas</string>
+    <string name="btn_milhas_metros">Milhas ➡ Metros</string>
+    <string name="btn_cm_milhas">Cm ➡ Milhas</string>
+    <string name="btn_milhas_cm">Milhas ➡ Cm</string>
+
+    <string name="btn_limpar_historico">Limpar Histórico</string>
+    <string name="historico_titulo">Histórico</string>
+    <string name="resultado_prefix">Resultado:</string>
+
+    <string name="msg_valor_vazio">Digite um valor</string>
+    <string name="msg_valor_zero">O valor não pode ser zero</string>
+    <string name="msg_valor_invalido">Valor inválido</string>
+    <string name="msg_historico_limpo">Histórico limpo</string>
+    <string name="resultado" />
+
+    <string-array name="tipos_conversao">
+        <item>Selecione o tipo de conversão</item>
+        <item>Metros para Km</item>
+        <item>Km para Metros</item>
+        <item>Cm para Metro</item>
+        <item>Cm para Km</item>
+        <item>Km para Cm</item>
+        <item>Km para Milhas</item>
+        <item>Milhas para Km</item>
+        <item>Metro para Milhas</item>
+        <item>Milhas para Metro</item>
+        <item>Cm para Milhas</item>
+        <item>Milhas para Cm</item>
+    </string-array>
+
+</resources>
